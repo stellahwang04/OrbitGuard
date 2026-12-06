@@ -11,14 +11,16 @@ https://github.com/user-attachments/assets/2a5e95de-c311-402e-9b3a-ff0a88404b5e
 
 **ScreenShots**
 Live: 
-<img width="1440" height="778" alt="live_photo" src="https://github.com/user-attachments/assets/f8990e4d-1166-4be2-ab43-0adefc16d13a" />
-<img width="1440" height="778" alt="live_photo2" src="https://github.com/user-attachments/assets/ed94ba93-b7d2-40d8-a6ba-e748dc39f798" />
-<img width="1440" height="778" alt="live_photo3" src="https://github.com/user-attachments/assets/7ae400f0-e2b7-4d1c-84fe-3aba410dba4d" />
+
+<img width="498" height="705" alt="live_photo_full" src="https://github.com/user-attachments/assets/5d67c2c1-2825-4160-9ca6-73644c64ccbb" />
+
 
 Synthetic: 
-<img width="1136" height="727" alt="synthetic_photo2" src="https://github.com/user-attachments/assets/e488e0f7-5a03-45da-a766-54e7e8893b22" />
-<img width="1125" height="778" alt="synthetic_photo" src="https://github.com/user-attachments/assets/709d562f-eb6c-4eab-880f-42d2ddcb3a34" />
-<img width="1145" height="777" alt="synthetic_photo3" src="https://github.com/user-attachments/assets/ee1d2114-62c6-4273-8caf-5211958fb0db" />
+
+<img width="500" height="688" alt="synthetic_full" src="https://github.com/user-attachments/assets/d2fdeb7c-5587-42cb-b602-de107a56ef56" />
+<img width="743" height="586" alt="synthetic_full2" src="https://github.com/user-attachments/assets/cbae890f-f6a4-40c8-9ccd-e34c4e31ff21" />
+
+
 
 ## Architecture
 
