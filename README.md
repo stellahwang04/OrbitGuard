@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/cf6bdb01-de31-4d4a-a4c2-51c4299633ab
 Synthetic: 
 https://github.com/user-attachments/assets/2a5e95de-c311-402e-9b3a-ff0a88404b5e
 
-**ScreenShots**. 
+**ScreenShots** 
 
 Live:  
 
