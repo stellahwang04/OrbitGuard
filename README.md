@@ -2,6 +2,24 @@
 
 Real-time satellite monitoring and anomaly detection platform. Retrieves orbital elements from CelesTrak's OMM catalog, propagates positions with SGP4, and visualizes ~289 satellites on an interactive 3D globe with live telemetry charts. Selecting a satellite — by clicking its dot on the globe or its name in the catalog list — highlights it everywhere: globe label, catalog highlight, and telemetry charts. Two data source modes: CelesTrak (real SGP4-propagated orbits) and Synthetic (same satellite catalog with noise and anomaly injection). Includes conjunction screening and a real-time anomaly detection engine.
 
+**Project Demo**
+Live: 
+https://github.com/user-attachments/assets/cf6bdb01-de31-4d4a-a4c2-51c4299633ab
+
+Synthetic: 
+https://github.com/user-attachments/assets/2a5e95de-c311-402e-9b3a-ff0a88404b5e
+
+**ScreenShots**
+Live: 
+<img width="1440" height="778" alt="live_photo" src="https://github.com/user-attachments/assets/f8990e4d-1166-4be2-ab43-0adefc16d13a" />
+<img width="1440" height="778" alt="live_photo2" src="https://github.com/user-attachments/assets/ed94ba93-b7d2-40d8-a6ba-e748dc39f798" />
+<img width="1440" height="778" alt="live_photo3" src="https://github.com/user-attachments/assets/7ae400f0-e2b7-4d1c-84fe-3aba410dba4d" />
+
+Synthetic: 
+<img width="1136" height="727" alt="synthetic_photo2" src="https://github.com/user-attachments/assets/e488e0f7-5a03-45da-a766-54e7e8893b22" />
+<img width="1125" height="778" alt="synthetic_photo" src="https://github.com/user-attachments/assets/709d562f-eb6c-4eab-880f-42d2ddcb3a34" />
+<img width="1145" height="777" alt="synthetic_photo3" src="https://github.com/user-attachments/assets/ee1d2114-62c6-4273-8caf-5211958fb0db" />
+
 ## Architecture
 
 ```
